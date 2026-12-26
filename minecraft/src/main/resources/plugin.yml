@@ -1,0 +1,25 @@
+name: CorruptedLinkPlugin
+version: 1.1.0
+main: com.corrupted.linkplugin.LinkPlugin
+api-version: '1.20'
+author: Luna Hook
+description: Minecraft-Discord account linking and role sync plugin
+
+commands:
+  link:
+    description: Link your Minecraft account to your Discord account
+    usage: /link <code>
+    aliases: [discordlink]
+  mping:
+    description: Check plugin and Discord connection status
+    usage: /mping
+    aliases: [mpluginping]
+  mreload:
+    description: Reload configuration and messages
+    usage: /mreload
+    permission: corruptedlink.reload
+
+permissions:
+  corruptedlink.reload:
+    description: Allow reloading the plugin configuration
+    default: op

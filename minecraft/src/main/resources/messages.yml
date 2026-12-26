@@ -1,0 +1,116 @@
+# ─── Messages ───
+# All user-facing text lives here. Supports {placeholder} variables.
+
+linking:
+  dm_instructions: |
+    **Account Linking**
+
+    Your linking code: `{code}`
+
+    **Step 1:** Join the Minecraft server at `{server_ip} (lobby)`
+    **Step 2:** Run `/link {code}` in-game
+    **Step 3:** Click the button below to fill out the questionnaire
+
+    ⏰ This code expires in {ttl_hours} hours.
+  questionnaire_button: "Fill Out Questionnaire"
+  questionnaire_title: "Account Linking Questionnaire"
+  timeout_message: "Your linking code has expired. Run `/link` again to get a new one."
+  success_message: "✅ Your Discord account has been successfully linked to Minecraft account **{minecraft_ign}**! You have been assigned the **{role_name}** role.\n\nGo back to Discord for more instructions."
+  already_linked: "Your Discord account is already linked to **{minecraft_ign}**. Contact an admin if this is incorrect."
+  link_complete: "✅ Account linked! {mention} is now synced with **{minecraft_ign}**."
+
+age_verification:
+  prompt: "By continuing, you confirm you are **13 years of age or older**. Do you agree?"
+  yes_button: "Yes, I am 13+"
+  no_button: "No"
+  no_response: "Thank you for your honesty. You can retry at any time."
+  already_has_role: "You already have the **{role_name}** role."
+  missing_prerequisite: "You need the **{required_role}** role to apply for **{role_name}**."
+  success: "✅ Age verification submitted. Please confirm you have Simple Voice Chat mod installed."
+  svc_prompt: |
+    **Simple Voice Chat Mod Check**
+
+    Do you have the **Simple Voice Chat** mod installed on your Minecraft client?
+
+    If not, download it from: {modrinth_url}
+
+    This is required to use voice features on our server.
+  svc_yes_response: "✅ Great! You have been assigned the **Voice Applicant** role. A staff member will review your application."
+  svc_no_response: "❌ You need to install Simple Voice Chat to proceed with the voice application.\n\nDownload it here: {modrinth_url}\n\nYou can retry `/apply voice` after installing."
+  svc_yes_button: "Yes, I have SVC installed"
+  svc_no_button: "Not yet, I need to install it"
+  svc_auto_detected: "✅ Simple Voice Chat detected for **{username}**. Auto-promoted to **Voice**."
+  svc_already_voice: "You already have the **Voice** role."
+
+actor:
+  missing_voice: "You need the **Voice** role to apply for **Actor**. Please complete age verification first."
+  membership_requirement: "You need to be a member for at least **{required_days} days**. You've been here **{current_days} days**. Try again in **{remaining_days} day(s)**."
+  cooldown: "Your previous Actor application was denied. Reapply in **{remaining_cooldown}**."
+  already_applied: "You already have an active **Actor Applicant** application."
+  success: "✅ You have the **Voice** role and have been a member for 7+ days. You have been assigned the **Actor** role!"
+
+inactive_lore:
+  missing_actor: "You need the **Actor** role to apply for **Inactive Lore**."
+  cooldown: "Your previous Inactive Lore application was denied. Reapply in **{remaining_cooldown}**."
+  already_applied: "You already have an active **Inactive Lore Applicant** application."
+  channel_name: "lore-application-{username}"
+  channel_description: "This is your Inactive Lore application. The **{reviewer_role}** team will review your responses."
+  starter_questions:
+    - "Tell us about your character concept."
+    - "What storylines are you interested in?"
+    - "What can you bring to our lore community?"
+  approval_message: "✅ Your Inactive Lore application has been approved! You now have the **Inactive Lore** role."
+  denial_message: "❌ Your Inactive Lore application has been denied."
+  denial_reason: "**Reason:** {reason}"
+
+active_lore:
+  missing_inactive: "You need the **Inactive Lore** role to apply for **Active Lore**."
+  cooldown: "Your previous Active Lore application was denied. Reapply in **{remaining_cooldown}**."
+  already_applied: "You already have an active **Active Lore** application."
+  channel_name: "active-lore-application-{username}"
+  channel_description: "This is your Active Lore application. The **{reviewer_role}** team will review your responses."
+  starter_questions:
+    - "What storyline would you like to be active in?"
+    - "How much time can you commit?"
+    - "Do you have prior lore roleplay experience?"
+  approval_message: "✅ Your Active Lore application has been approved! You now have the **Active Lore** role."
+  denial_message: "❌ Your Active Lore application has been denied."
+  denial_reason: "**Reason:** {reason}"
+
+notifications:
+  role_assigned: "🎭 **Role Update** | {username} ({discord_id})\n**Role:** {role_name}\n**Action:** {action}\n**Staff:** {staff_name}"
+  lookup_title: "User Lookup: {username}"
+  lookup_minecraft: "**Minecraft Account:** {minecraft_ign}\n**Linked:** {linked_at}"
+  lookup_discord: "**Discord ID:** {discord_id}\n**Current Roles:** {roles}"
+  lookup_applications: "**Applications:**\n{applications}"
+  lookup_actions: "**Recent Actions:**\n{actions}"
+  lookup_questionnaire: "**Questionnaire:**\n{questionnaire}"
+  no_data: "No data found for that user."
+
+general:
+  ping_response: "Pong! Discord bot is online. Minecraft plugin: ✅ Online"
+  reload_success: "✅ Configuration reloaded successfully."
+  no_permission: "❌ You need the **{required_role}** role to use this command."
+  user_not_found: "❌ User not found in this server."
+  role_not_found: "❌ Role not configured. Check config.yml."
+  role_already_assigned: "**{username}** already has **{role_name}**."
+  role_assigned: "✅ Assigned **{role_name}** to {mention}."
+  application_not_found: "No pending **{role_name}** application for **{username}**."
+  channel_not_found: "No application channel for **{username}** ({role_name})."
+  channel_deleted: "✅ Deleted application channel for **{username}** ({role_name})."
+  invalid_role: "Invalid role. Valid: voice, actor, inactive_lore, active_lore, lore+."
+  applicant_role_exists: "You already have a pending applicant role. Wait for it to be reviewed first."
+  mod_log_entry: "**{action}** | {username} ({discord_id}) | Role: {role_name} | Staff: {staff_name}"
+  denied_dm: "Your **{role_name}** application has been denied.\n{reason_text}"
+  approved_dm: "Congratulations! Your **{role_name}** application has been approved!"
+  cannot_dm: "I couldn't send you a DM. Please enable DMs from server members."
+
+minecraft:
+  link_success: "&aSuccessfully linked! Go back to Discord for more instructions."
+  link_invalid: "&cInvalid or expired linking code. Run /link on Discord to get a new one."
+  link_used: "&cThis linking code has already been used."
+  ping_response: "&aPong! Minecraft plugin is online. Discord bot: {discord_status}"
+  reload_success: "&aConfiguration reloaded successfully."
+  player_only: "&cOnly players can use this command."
+  usage: "&eUsage: /link <code>"
+  error: "&cAn error occurred. Try again later."

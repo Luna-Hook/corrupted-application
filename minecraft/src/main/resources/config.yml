@@ -1,0 +1,58 @@
+# v1.1.0
+# ─── Corrupted Link Plugin ───
+# Everything is configured from this single file.
+# After editing, run /mreload or restart the server.
+#
+# This file was changed in the latest update.
+
+discord:
+  token: "YOUR_BOT_TOKEN_HERE"
+  guild_id: "YOUR_GUILD_ID_HERE"
+
+roles:
+  filler: ""
+  voice: ""
+  voice_applicant: ""
+  actor: ""
+  actor_applicant: ""
+  inactive_lore: ""
+  inactive_lore_applicant: ""
+  active_lore: ""
+  inactive_lore_reviewer: ""
+  protagonist: ""
+  lore_plus: ""
+  lore_plus_admin: ""
+  admin: ""
+
+channels:
+  mod_log: ""
+  notifications: ""
+  applications_panel: ""
+
+voice:
+  modrinth_url: "https://modrinth.com/plugin/simple-voice-chat"
+
+minecraft:
+  server_ip: "play.example.com"
+
+database:
+  path: "bot.db"
+
+linking:
+  code_length: 6
+  code_ttl_hours: 24
+
+cooldowns:
+  denial_days: 3
+
+applications:
+  category_name: "Applications"
+  timezone_mode: "free_text"
+  timezone_options: []
+  community_time_mode: "free_text"
+  community_time_options: []
+  custom_questions:
+    - id: "why_join"
+      label: "Why do you want to join this community?"
+      required: true
+      type: "paragraph"
